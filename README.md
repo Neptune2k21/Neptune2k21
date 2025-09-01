@@ -9,7 +9,7 @@
 ---
 
 ## 🚀 À propos de moi
-- 🎓 Étudiant en 2ème année de **BUT Informatique** à l'IUT Dijon-Nevers  
+- 🎓 Étudiant en 3ème année de **BUT Informatique** à l'IUT Dijon-Nevers  
 - 💻 Spécialisé en **développement Full-Stack**  
 - 🌱 Toujours curieux et motivé à apprendre les **technologies modernes**  
 - 💬 Prêt à discuter de **développement Web**, **programmation** et **innovation technologique**
