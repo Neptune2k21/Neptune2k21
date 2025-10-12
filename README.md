@@ -36,11 +36,8 @@
 
 ## 🌟 Projets Sélectionnés
 <div align="center">
-  <a href="https://github.com/neptune2k21/mon-portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=neptune2k21&repo=mon-portfolio&theme=nord&hide_border=true" />
-  </a>
-  <a href="https://github.com/neptune2k21/tp-7-nextjs">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=neptune2k21&repo=tp-7-nextjs&theme=nord&hide_border=true" />
+  <a href="https://github.com/neptune2k21/Tamis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=neptune2k21&repo=tamis&theme=nord&hide_border=true" />
   </a>
 </div>
 
